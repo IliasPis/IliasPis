@@ -185,6 +185,7 @@ The repositories of the six Unity games also contain a small C# library about a 
 | Since 2024 | **Founder & Lead Developer, Falcon Feather Game Studio**<br>Gameplay systems and real-time applications, with a team of eight developers and artists |
 | 2024 to 2026 | **Frontend Team Leader, Xrysos Odigos (Yellow Pages)**<br>Web applications with Vue.js, Nuxt, Node.js and Nitro, with a team of four frontend engineers |
 | 2023 to 2024 | **Game Developer & Full Stack Developer, Innovation Hive**<br>Serious games and learning platforms in international teams |
+| 2023 | **Frontend Developer (Erasmus+ Internship), Asociación Recreación de los Sitios de Zaragoza**<br>Web interfaces in HTML, CSS and JavaScript, in an international team |
 | 2023 to 2025 | **Indie Game Designer/Developer, Freelance**<br>Games with Unity, C# and Unreal Engine 5, including PRAISE, Revive 5.0 and EMPOWERSDGs |
 | 2022 to 2026 | **Founder & Full Stack Developer, Weberry**<br>Websites, online shops and custom solutions, from the first meeting to hosting and maintenance |
 

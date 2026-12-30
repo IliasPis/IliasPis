@@ -13,7 +13,7 @@ I am a software engineer, full stack developer and game developer. I write code,
 - **Games:** 9 game projects, seven of them educational games for European projects
 - **Teams:** four frontend engineers at Xrysos Odigos (Yellow Pages), eight developers and artists at Falcon Feather Game Studio
 
-Larissa, Greece · Greek and English · [LinkedIn](https://www.linkedin.com/in/ilias-pisanos/)
+Larissa, Greece · Greek and English · [iliaspisanos.com](https://iliaspisanos.com) · [LinkedIn](https://www.linkedin.com/in/ilias-pisanos/)
 
 ## Web application
 
@@ -26,6 +26,81 @@ Larissa, Greece · Greek and English · [LinkedIn](https://www.linkedin.com/in/i
 - **Documentation:** [architecture](https://github.com/IliasPis/client-portal/blob/main/docs/architecture.md), [security](https://github.com/IliasPis/client-portal/blob/main/docs/security.md) and [the main decisions with their cost](https://github.com/IliasPis/client-portal/blob/main/docs/decisions.md).
 
 Laravel, PHP, Inertia, Vue.js, TypeScript, Tailwind CSS, PostgreSQL, Docker
+
+## Websites and online shops
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/tribute-sirena-showcase"><img src="images/tribute-sirena.webp" width="100%" alt="The homepage of Tribute Sirena, with a large gold medallion that shows a mermaid"></a>
+<p><b><a href="https://github.com/IliasPis/tribute-sirena-showcase">Tribute Sirena</a></b>, <a href="https://tribute.gr">live</a><br>
+The website of a restaurant bar in Piraeus, with real-time 3D scenes, a searchable menu and table booking.</p>
+<p>Next.js, React, TypeScript, Three.js, GSAP</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/about-fishing-showcase"><img src="images/about-fishing.webp" width="100%" alt="The homepage of About Fishing, with new models of lures on a slanted blue banner"></a>
+<p><b><a href="https://github.com/IliasPis/about-fishing-showcase">About Fishing</a></b>, <a href="https://aboutfishing.gr">live</a><br>
+A fishing shop for retail and trade customers, rebuilt while the previous shop remained open.</p>
+<p>WordPress, WooCommerce, PHP, JavaScript, Redis</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/car-cosmos-showcase"><img src="images/car-cosmos.webp" width="100%" alt="The homepage of Car Cosmos, with a selected Volkswagen Golf 7 next to a dark car with its lights on"></a>
+<p><b><a href="https://github.com/IliasPis/car-cosmos-showcase">Car Cosmos</a></b>, in development<br>
+A shop with more than 60,000 products for cars, which checks whether each one fits the customer's car.</p>
+<p>WooCommerce, PHP, JavaScript, SQL</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/printopia-crafts-showcase"><img src="images/printopia-crafts.webp" width="100%" alt="The 3D studio of Printopia Crafts, with a blue sign for the name Maria"></a>
+<p><b><a href="https://github.com/IliasPis/printopia-crafts-showcase">Printopia Crafts</a></b>, in development<br>
+A shop where customers design 3D prints, stickers and cards, and see the exact shape that will be printed.</p>
+<p>WooCommerce, PHP, JavaScript, Three.js, Python</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/terravera-showcase"><img src="images/terravera.webp" width="100%" alt="The homepage of Dear Green, with a garden behind the headline"></a>
+<p><b><a href="https://github.com/IliasPis/terravera-showcase">Terravera</a></b>, in development<br>
+The website of Dear Green, a plant nursery and landscaping company, with one clear structure for six services.</p>
+<p>WordPress, Elementor, PHP, CSS</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/business-websites-showcase"><img src="images/business-websites.webp" width="100%" alt="The homepage of The Dog Wash, with a white dog in front of blue waves"></a>
+<p><b><a href="https://github.com/IliasPis/business-websites-showcase">Business websites</a></b>, live<br>
+Five websites for local businesses: The Dog Wash, Cantineros, Kontos Metal, Dr Soukou and Kaisaris Cars.</p>
+<p>WordPress, PHP, HTML, CSS, JavaScript</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IliasPis/learning-platforms-showcase"><img src="images/learning-platforms.webp" width="100%" alt="The LIFE Mercury-Free e-Hub, with a large menu over a photograph of mercury drops"></a>
+<p><b><a href="https://github.com/IliasPis/learning-platforms-showcase">Learning platforms</a></b>, live<br>
+Four platforms for European projects on mercury pollution, nutrition and climate, organic waste and mental health.</p>
+<p>WordPress, Moodle, PHP, SQL</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://iliaspisanos.com"><img src="images/portfolio.webp" width="100%" alt="The entrance of a studio with the name Ilias Pisanos above it"></a>
+<p><b><a href="https://iliaspisanos.com">iliaspisanos.com</a></b>, live<br>
+My portfolio, in English and Greek. It presents the projects and games with recordings and interactive previews.</p>
+<p>Nuxt, Vue.js, Three.js</p>
+</td>
+</tr>
+</table>
+
+Each repository is a case study that describes the functions, the architecture and my contribution, and links to the full case study on iliaspisanos.com. The source code of the websites is not public.
+
+### Code samples for the web
+
+Five of these repositories also contain a code sample about a technical question of the project. The samples were written for these repositories, are separate from the code of the websites and use invented data. They have 387 automated tests, which run on GitHub after every change.
+
+| Topic | Language | Sample |
+| --- | --- | --- |
+| A search that understands other spellings, and a check whether a part fits a car | PHP | [Car Cosmos](https://github.com/IliasPis/car-cosmos-showcase/tree/main/code-sample) |
+| A plugin for WooCommerce that protects a sale price during automatic updates | PHP | [About Fishing](https://github.com/IliasPis/about-fishing-showcase/tree/main/code-sample) |
+| Letters that become one solid for a 3D printer, with a price from the server | Python | [Printopia Crafts](https://github.com/IliasPis/printopia-crafts-showcase/tree/main/code-sample) |
+| A 3D scene that loads only when it helps, and a booking that arrives exactly once | TypeScript | [Tribute Sirena](https://github.com/IliasPis/tribute-sirena-showcase/tree/main/code-sample) |
+| Accessible service pages from one structure, tested in three browsers | HTML, CSS | [Terravera](https://github.com/IliasPis/terravera-showcase/tree/main/code-sample) |
 
 ## Games
 
@@ -118,8 +193,8 @@ The repositories of the six Unity games also contain a small C# library about a 
 | Area | Technologies and practices |
 | --- | --- |
 | **Programming languages** | TypeScript, JavaScript, PHP, C#, C++, Python, SQL |
-| **Web applications** | Vue.js, Nuxt, Pinia, React, Node.js, Nitro |
-| **Websites and online shops** | WordPress, WooCommerce, custom plugins, technical SEO |
+| **Web applications** | Vue.js, Nuxt, Pinia, React, Three.js, Node.js, Nitro |
+| **Websites and online shops** | WordPress, WooCommerce, Moodle, custom plugins, technical SEO |
 | **Games** | Unreal Engine 5, Blueprints, Unity, Photon PUN, WebGL |
 | **Data and operations** | MySQL, Supabase, Docker, Linux |
 | **Quality** | Automated tests, code reviews, performance measurements, WCAG 2.1 AA accessibility practices |

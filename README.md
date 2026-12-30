@@ -13,7 +13,7 @@ I am a software engineer, full stack developer and game developer. I write code,
 - **Games:** 9 game projects, seven of them educational games for European projects
 - **Teams:** four frontend engineers at Xrysos Odigos (Yellow Pages), eight developers and artists at Falcon Feather Game Studio
 
-Larissa, Greece · Greek and English · [iliaspisanos.com](https://iliaspisanos.com) · [LinkedIn](https://www.linkedin.com/in/ilias-pisanos/)
+Larissa, Greece · Greek and English · [iliaspisanos.com](https://iliaspisanos.com) · [LinkedIn](https://www.linkedin.com/in/ilias-pisanos/) · [Upwork](https://www.upwork.com/freelancers/~0100582181d7dfdd24)
 
 ## Web application
 
